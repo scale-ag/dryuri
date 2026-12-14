@@ -1,3 +1,15 @@
 <!doctype html>
-<html lang="pt-BR" data-theme="dark"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; base-uri 'none'; form-action 'none'"><meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer"><title>Dr. Yuri Moresco · Dashboard Scale</title><script type="module" src="./painel.js"></script></head>
-<body><a class="skip" href="#main">Pular para o conteúdo</a><div class="app"><aside class="sidebar" id="sidebar"><div class="logo"><div class="logo-main">Dr. Yuri Moresco</div><div class="logo-sub">Dashboard · Agência Scale</div></div><div class="side-sec">DASHBOARDS</div><nav class="nav" id="tabs" aria-label="Visões do dashboard"></nav><div class="side-foot">Google Ads · Somente leitura<br>Coleta prevista a cada 10 min<br><span id="account"></span></div></aside><div class="scrim" aria-hidden="true"></div><div class="main-area"><header class="topbar" id="topbar"></header><div class="subbar" id="filters"></div><div id="banner" role="status"></div><main id="main" class="page-content"><p>Carregando dados…</p></main></div></div></body></html>
+<html lang="pt-BR" data-theme="dark"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; base-uri 'none'; form-action 'none'"><meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer"><title>Dr. Yuri Moresco · Dashboard Scale</title><meta name="theme-color" content="#0f1117">
+<style>
+html[data-theme="dark"]{background:#0f1117;color-scheme:dark}
+body{margin:0;background:#0f1117;color:#f2f3f5;font:14px/1.4 "Segoe UI",system-ui,sans-serif}
+body:has(.boot) .app,body:has(.boot) .skip{visibility:hidden}
+.boot{visibility:visible;position:fixed;inset:0;z-index:100;display:grid;place-content:center;justify-items:center;gap:8px;background:#0f1117;color:#9aa1ad}
+.boot strong{font-size:19px;letter-spacing:.02em;color:#f2f3f5}
+.boot::before{content:"";width:26px;height:26px;margin-bottom:8px;border:3px solid #292f40;border-top-color:#6687ff;border-radius:50%;animation:turn .85s linear infinite}
+@keyframes turn{to{transform:rotate(360deg)}}
+@media(prefers-reduced-motion:reduce){.boot::before{animation:none}}
+</style>
+<link rel="preload" href="/dash-yuri-moresco/data/version.json" as="fetch" crossorigin="anonymous">
+<script type="module" src="./painel.js?v=2"></script></head>
+<body><a class="skip" href="#main">Pular para o conteúdo</a><div class="app"><aside class="sidebar" id="sidebar"><div class="logo"><div class="logo-main">Dr. Yuri Moresco</div><div class="logo-sub">Dashboard · Agência Scale</div></div><div class="side-sec">DASHBOARDS</div><nav class="nav" id="tabs" aria-label="Visões do dashboard"></nav><div class="side-foot">Google Ads · Somente leitura<br>Coleta prevista a cada 10 min<br><span id="account"></span></div></aside><div class="scrim" aria-hidden="true"></div><div class="main-area"><header class="topbar" id="topbar"></header><div class="subbar" id="filters"></div><div id="banner" role="status"></div><main id="main" class="page-content"><div class="boot" role="status"><strong>Dr. Yuri Moresco</strong><span>Carregando Google Ads…</span></div></main></div></div></body></html>
